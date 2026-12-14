@@ -89,22 +89,29 @@ func main() {
 	// this can be done by doing this
 	sliced_array_test := array_test[6:10]
 	fmt.Println(sliced_array_test)
-	
+
 	// now for maps you can either make a hardcoded map or a map you can add something into
 	var mapping = make(map[string]string) // this is not hardcoded, you need to input values to this map
-	mapping["game"] = "CS:GO" //this is how you input values to a non hardcoded map, but this is still pretty much hardcoded since this is already pre-defined in the code
+	mapping["game"] = "CS:GO"             //this is how you input values to a non hardcoded map, but this is still pretty much hardcoded since this is already pre-defined in the code
 	mapping["hours_played"] = "6000"
 	mapping["started_playing"] = "2020"
-	
+
 	fmt.Printf("mapping\t%v\n", mapping)
-	
+
 	var mapping2 = map[string]int{"one": 1, "two": 2, "three": 3, "four": 4, "five": 5} // now this one is fully hardcoded, asyou can see, you already declared and inserted the map values in the variable itself
 	fmt.Printf("mapping2\t%v\n", mapping2)
-	
+
 	// you can also add an empty map for use later
 	var mapping3 = make(map[string]string)
 	fmt.Println(mapping3 == nil)
-	
+
+	// user inputs is as easy as it follows, it also just uses the fmt module
+	var user_input string
+
+	fmt.Print("Enter anything: ")
+	fmt.Scan(&user_input)
+	fmt.Println("Your input: " + user_input)
+
 }
 
 // must have (<variablename> *<datatype>) for you to be able to change values
